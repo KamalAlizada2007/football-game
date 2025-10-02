@@ -1,0 +1,9 @@
+<div class="game-container">
+  <canvas #gameCanvas></canvas>
+  <div class="controls">
+    <p>İdarəetmə: Ox düymələri ilə <strong>Team A</strong>-ın kapitanını hərəkət etdirin.</p>
+    <p>Topa toxunduqda avtomatik zərbə vurulur.</p>
+    <button (click)="resetGame()">Reset</button>
+    <button (click)="togglePause()">{{ paused ? 'Davam et' : 'Dayandır' }}</button>
+  </div>
+</div>
